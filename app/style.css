@@ -1,0 +1,66 @@
+/* Household Ledger: a household budget site. System fonts only, green ledger palette. */
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #1a1a1a; background: #f2f5f1; line-height: 1.5; }
+header { background: #14532d; color: #fff; padding: 14px 20px; display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: baseline; }
+header .brand { color: #fff; font-weight: 700; font-size: 20px; text-decoration: none; }
+header .brand span { color: #fbbf24; }
+nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+nav a { color: #cde8d4; text-decoration: none; padding: 2px 0; }
+nav a:hover { color: #fff; text-decoration: underline; }
+nav a[aria-current="page"] { color: #fff; font-weight: 700; border-bottom: 2px solid #fbbf24; }
+main { max-width: 1100px; margin: 0 auto; padding: 24px 20px 40px; }
+h1 { font-size: 30px; margin: 0 0 8px; color: #14532d; }
+h2 { font-size: 20px; margin: 0 0 12px; color: #14532d; }
+.lede { font-size: 17px; color: #33414f; max-width: 720px; margin: 0 0 24px; }
+section { background: #fff; border: 1px solid #d8e2d9; border-radius: 8px; padding: 18px 20px; margin-bottom: 20px; }
+.cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 20px; }
+.card { background: #fff; border: 1px solid #d8e2d9; border-top: 4px solid #15803d; border-radius: 8px; padding: 14px 16px; }
+.card-label { font-size: 13px; color: #5a6b7c; text-transform: uppercase; letter-spacing: 0.04em; }
+.card-value { font-size: 24px; font-weight: 700; color: #14532d; margin: 4px 0 2px; }
+.card-note { font-size: 13px; color: #5a6b7c; }
+.charts { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.chart { width: 100%; display: block; }
+.chart.tall { height: 320px; }
+.caption { font-size: 13px; color: #5a6b7c; margin: 8px 0 0; }
+.links { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.link-card { background: #14532d; color: #fff; border-radius: 8px; padding: 16px; text-decoration: none; display: block; }
+.link-card strong { display: block; font-size: 17px; margin-bottom: 4px; }
+.link-card span { color: #cde8d4; font-size: 13px; }
+.link-card:hover { background: #166534; }
+.controls { display: flex; flex-wrap: wrap; gap: 12px 20px; margin-bottom: 12px; }
+.controls label { font-weight: 600; font-size: 14px; }
+.controls input, .controls select { font: inherit; padding: 6px 8px; border: 1px solid #b9c4d0; border-radius: 6px; margin-left: 6px; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #e3e8ee; }
+th { color: #14532d; border-bottom: 2px solid #14532d; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+tbody tr:hover { background: #f2f5f1; }
+tfoot td { font-weight: 700; border-top: 2px solid #14532d; }
+.over { color: #b91c1c; font-weight: 700; }
+.under { color: #15803d; font-weight: 700; }
+.bar-track { background: #e3e8ee; border-radius: 6px; height: 12px; overflow: hidden; margin: 8px 0 4px; }
+.bar-fill { background: #15803d; height: 100%; border-radius: 6px; }
+.bar-fill.done { background: #14532d; }
+.goal { margin-bottom: 20px; }
+.goal h3 { margin: 0 0 2px; font-size: 17px; color: #14532d; }
+.goal p { margin: 0; color: #33414f; }
+.goal .amounts { font-size: 14px; color: #5a6b7c; }
+.planner-result { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 16px 0; }
+.planner-box { background: #f2f5f1; border: 1px solid #d8e2d9; border-radius: 8px; padding: 14px 16px; }
+.planner-box .card-label { font-size: 13px; color: #5a6b7c; text-transform: uppercase; letter-spacing: 0.04em; }
+.planner-box .card-value { font-size: 22px; font-weight: 700; color: #14532d; margin: 4px 0 2px; }
+button { font: inherit; font-weight: 600; padding: 8px 14px; border: 1px solid #14532d; border-radius: 6px; background: #14532d; color: #fff; cursor: pointer; }
+button:hover { background: #166534; }
+footer { background: #14532d; color: #cde8d4; padding: 18px 20px; font-size: 13px; }
+footer .wrap { max-width: 1100px; margin: 0 auto; }
+footer strong { color: #fff; }
+@media (max-width: 720px) {
+  .cards { grid-template-columns: 1fr 1fr; }
+  .charts { grid-template-columns: 1fr; }
+  .links { grid-template-columns: 1fr 1fr; }
+  .planner-result { grid-template-columns: 1fr; }
+  h1 { font-size: 24px; }
+  .card { padding: 12px; }
+  .card-value { font-size: 17px; }
+}
